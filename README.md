@@ -1,3 +1,5 @@
+
+
 <p align="center">
     <br>
     <img src="https://raw.githubusercontent.com/cnvs/art/master/github-header.png" width="400">
@@ -48,10 +50,9 @@ Note that this is NOT run by default when you run `php artisan db:seed`
 5. Run `php artisan serve`
 
 6. (Optional) If you haven't used the seeder (see above) to create an admin user yet, you should do that now. Navigate your browser to /register to create an admin user.
-Then go to /login and log in to the CMS / Admin dashboard using your admin username and password (or username and password: `admin@gmail.com / admin1234` if you used the seeder)
+Then go to /login and log in to the CMS / Admin dashboard using your admin username and password (or username and password: `admin@gmail.com / 12345678` if you used the seeder)
 
 7. Navigate your browser to /blog to see the Blog's front-end.
-
 
 
 
